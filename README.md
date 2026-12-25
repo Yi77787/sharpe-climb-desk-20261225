@@ -1,4 +1,4 @@
-[![make.fun](https://make.fun/badge/desk-sharpe-climb-20261224/makefun.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
+[![make.fun](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
 [![rank](https://make.fun/badge/desk-sharpe-climb-20261224/Yi77787/sharpe-climb-desk-20261225/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224/leaderboard)
 [![reward](https://make.fun/badge/desk-sharpe-climb-20261224/Yi77787/sharpe-climb-desk-20261225/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
 
